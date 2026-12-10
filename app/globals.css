@@ -677,3 +677,69 @@ button:active:not(:disabled){transform:scale(.97)}
  .sidebar{padding-bottom:14px!important}
  .sidebar>nav{overflow-y:scroll!important;touch-action:pan-y}
 }
+
+
+/* Phase 6 contrast and readability improvements for the dark theme */
+.phase-six .section-heading .eyebrow{color:#9ac9a8}
+.phase-six .section-heading h1{color:#f1f6f0}
+.phase-six .section-heading p{color:#c0ccc3}
+.phase-six .register-hero{
+ background:#eaf4e8;
+ border:1px solid #c6ddc8;
+}
+.phase-six .register-hero .eyebrow{color:#4e8060}
+.phase-six .register-hero h2{color:#183b2b}
+.phase-six .register-hero p{color:#52685a}
+.phase-six .register-facts span{color:#356b49}
+.phase-six .register-quiz.panel,
+.phase-six .register-result.panel{
+ background:#182a21;
+ border:1px solid #365344;
+ color:#edf5ee;
+}
+.phase-six .register-progress-head{color:#c3d2c7}
+.phase-six .register-progress-head span:last-child{color:#b6d8bd}
+.phase-six .register-progress{background:#35483d}
+.phase-six .register-progress i{background:linear-gradient(90deg,#66b985,#a2d8a9)}
+.phase-six .register-context{
+ background:#f0f6ed;
+ border:1px solid #c7ddc7;
+}
+.phase-six .register-context .eyebrow{color:#4c815b}
+.phase-six .register-context h2{color:#193d2b}
+.phase-six .register-context p{color:#405b49}
+.phase-six .register-context>small{background:#dcebdc;color:#315e3c}
+.phase-six .register-question>b{color:#f0f6f0}
+.phase-six .register-options button{
+ background:#24392e;
+ border:1px solid #526d5b;
+ color:#f0f5f0;
+}
+.phase-six .register-options button>span{background:#385642;color:#e4f3e5}
+.phase-six .register-options button:hover:not(:disabled){background:#304b3a;border-color:#91c49a}
+.phase-six .register-options button.right{background:#244d35;border-color:#75b987;color:#e7f8e9}
+.phase-six .register-options button.wrong{background:#542f2c;border-color:#c8877c;color:#ffebe7}
+.phase-six .register-feedback{background:#21452f;border-color:#5e9d6b}
+.phase-six .register-feedback>b{color:#b9efc2}
+.phase-six .register-feedback p{color:#e0eee2}
+.phase-six .register-feedback small{color:#c6d8c9}
+.phase-six .register-feedback.wrong{background:#4b302d;border-color:#b97970}
+.phase-six .register-feedback.wrong>b{color:#ffc2b8}
+.phase-six .register-feedback.wrong p,
+.phase-six .register-feedback.wrong small{color:#f4d9d5}
+.phase-six .register-result-icon{background:#294a35;color:#b5e5bd}
+.phase-six .register-result h2{color:#f0f6f0}
+.phase-six .register-result>p{color:#c3d0c6}
+.phase-six .register-score{color:#a8e2b2}
+.phase-six .register-score small{color:#c3d0c6}
+.phase-six .register-review>div{background:#24392e;border-color:#476151}
+.phase-six .register-review>div>span{background:#355943;color:#c9f0cf}
+.phase-six .register-review b{color:#f0f5f0}
+.phase-six .register-review small{color:#c1d0c5}
+.phase-six .register-note{background:#20372a;border-color:#45624d;color:#e0ebe2}
+.phase-six .register-note svg{color:#a7d9ad}
+.phase-six .register-note p{color:#d3e0d6}
+.phase-six .register-actions .primary-btn,
+.phase-six .register-result .primary-btn{background:#4b9a68;color:#fff}
+.phase-six .register-actions .primary-btn:hover,
+.phase-six .register-result .primary-btn:hover{background:#397d53}
