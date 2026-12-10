@@ -788,3 +788,98 @@ button:active:not(:disabled){transform:scale(.97)}
  color:#7c3029!important;
  border:2px solid #c76c60!important;
 }
+
+
+/* Phase 7: full contrast pass for the Menyimak screen */
+.phase-seven .section-heading .eyebrow{color:#9ac9a8}
+.phase-seven .section-heading h1{color:#f1f6f0}
+.phase-seven .section-heading p{color:#c0ccc3}
+.phase-seven .listening-hero{
+ background:#eaf4e8;
+ border:1px solid #c6ddc8;
+}
+.phase-seven .listening-hero .eyebrow{color:#4e8060}
+.phase-seven .listening-hero h2{color:#183b2b}
+.phase-seven .listening-hero p{color:#52685a}
+.phase-seven .listening-facts span{color:#356b49}
+.phase-seven .listening-card,
+.phase-seven .listening-result{
+ background:#182a21;
+ border:1px solid #365344;
+ color:#edf5ee;
+}
+.phase-seven .listening-top{color:#d0ddd2}
+.phase-seven .listening-level{background:#dcebdc;color:#285b39}
+.phase-seven .listening-level.level-menengah{background:#fff0d0;color:#754d13}
+.phase-seven .listening-level.level-lanjutan{background:#eee5ff;color:#51378a}
+.phase-seven .listening-progress{background:#35483d}
+.phase-seven .listening-progress i{background:linear-gradient(90deg,#66b985,#a2d8a9)}
+.phase-seven .listening-context{
+ background:#f0f6ed;
+ border:1px solid #c7ddc7;
+}
+.phase-seven .listening-context .eyebrow{color:#4c815b}
+.phase-seven .listening-context h2{color:#193d2b}
+.phase-seven .listening-context p{color:#405b49}
+.phase-seven .listening-player{
+ background:#24392e;
+ border:1px solid #526d5b;
+}
+.phase-seven .listening-disc{background:#385943;color:#c9efcf}
+.phase-seven .listening-player-copy b{color:#f0f6f0}
+.phase-seven .listening-player-copy small{color:#c2d1c5}
+.phase-seven .listening-player .listen-button{background:#4b9a68;color:#fff}
+.phase-seven .listening-speed{color:#d0ddd2}
+.phase-seven .listening-speed>div{background:#30483a}
+.phase-seven .listening-speed button{color:#d0ddd2}
+.phase-seven .listening-speed button.active{background:#eaf4e8;color:#204b31}
+.phase-seven .listening-warning{background:#fff0d0;color:#704b12}
+.phase-seven .listening-question{
+ background:#eaf3e8!important;
+ border:1px solid #bfd6c1!important;
+ border-radius:14px!important;
+ padding:17px 16px 16px!important;
+ margin-top:16px!important;
+}
+.phase-seven .listening-question>b{
+ display:block!important;
+ color:#173d2a!important;
+ font-size:14px!important;
+ font-weight:700!important;
+ line-height:1.6!important;
+ margin:0 0 14px!important;
+ opacity:1!important;
+}
+.phase-seven .listening-options button{
+ background:#fff!important;
+ color:#263c30!important;
+ border:1px solid #b9cbbb!important;
+ box-shadow:0 1px 2px rgba(15,40,25,.08)!important;
+}
+.phase-seven .listening-options button>span{background:#e5f0e4!important;color:#285b39!important}
+.phase-seven .listening-options button.selected{background:#f3f9f1!important;border:2px solid #6b9f75!important;color:#244a30!important}
+.phase-seven .listening-options button.right{background:#e3f3e4!important;color:#174d2b!important;border:2px solid #4f9a60!important}
+.phase-seven .listening-options button.wrong{background:#fff0ed!important;color:#7c3029!important;border:2px solid #c76c60!important}
+.phase-seven .listening-feedback{background:#21452f;border-color:#5e9d6b}
+.phase-seven .listening-feedback>b{color:#b9efc2}
+.phase-seven .listening-feedback p{color:#e0eee2}
+.phase-seven .listening-feedback details{border-color:#55735b}
+.phase-seven .listening-feedback summary{color:#b9e6bf}
+.phase-seven .listening-transcript p{color:#e0ebe2}
+.phase-seven .listening-feedback.wrong{background:#4b302d;border-color:#b97970}
+.phase-seven .listening-feedback.wrong>b{color:#ffc2b8}
+.phase-seven .listening-feedback.wrong p{color:#f4d9d5}
+.phase-seven .listening-actions .primary-btn,
+.phase-seven .listening-result .primary-btn{background:#4b9a68;color:#fff}
+.phase-seven .listening-result-icon{background:#294a35;color:#b5e5bd}
+.phase-seven .listening-result h2{color:#f0f6f0}
+.phase-seven .listening-result>p{color:#c3d0c6}
+.phase-seven .listening-score{color:#a8e2b2}
+.phase-seven .listening-score small{color:#c3d0c6}
+.phase-seven .listening-review>div{background:#24392e;border-color:#476151}
+.phase-seven .listening-review>div>span{background:#355943;color:#c9f0cf}
+.phase-seven .listening-review b{color:#f0f5f0}
+.phase-seven .listening-review small{color:#c1d0c5}
+.phase-seven .listening-note{background:#20372a;border-color:#45624d;color:#e0ebe2}
+.phase-seven .listening-note svg{color:#a7d9ad}
+.phase-seven .listening-note p{color:#d3e0d6}
