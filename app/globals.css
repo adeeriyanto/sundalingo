@@ -4,3 +4,72 @@
 @media(max-width:1050px){.sidebar{width:220px}.main{margin-left:220px}.page-content{padding:30px 25px}.topbar{padding:0 25px}.stats-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.sidebar{transform:translateX(-100%);transition:transform .25s;width:270px;box-shadow:none}.sidebar.open{transform:translateX(0);box-shadow:20px 0 60px #13271f30}.close-mobile,.menu-btn{display:grid;place-items:center;border:0;background:none;color:var(--forest);cursor:pointer}.close-mobile{margin-left:auto}.main{margin-left:0}.topbar{height:62px;padding:0 16px}.menu-btn{padding:5px}.crumb{font-size:11px}.top-stats{gap:10px}.top-stats span{font-size:11px;gap:4px}.page-content{padding:22px 15px}.hero{padding:25px 22px;min-height:230px}.hero h1{font-size:27px}.hero-art{position:absolute;right:-40px;bottom:-5px;width:48%;opacity:.7}.hero>div:first-child{position:relative;z-index:1;max-width:75%}.stats-grid{gap:9px}.stat-card{padding:12px;gap:8px}.stat-icon{width:34px;height:34px}.stat-card b{font-size:17px}.content-grid,.profile-layout{grid-template-columns:1fr}.lesson-grid{grid-template-columns:1fr}.practice-grid{grid-template-columns:1fr 1fr}.vocab-row{grid-template-columns:1fr 55px 30px;gap:9px}.vocab-example{grid-column:1/3;grid-row:2}.sound-btn{grid-column:3;grid-row:1}.achievement-grid{grid-template-columns:1fr}.achievement-summary{gap:7px}.achievement-summary>div{padding:12px}.achievement-summary b{font-size:16px}.vocab-tools{flex-wrap:wrap}.search-box{flex-basis:100%}.vocab-tools select{height:40px}.lesson-body{padding:22px 18px}.answer-options{grid-template-columns:1fr}.section-heading h1{font-size:25px}}
 @media(max-width:390px){.hero>div:first-child{max-width:90%}.hero-art{opacity:.28}.practice-grid{grid-template-columns:1fr}.top-stats span{font-size:10px}.crumb{max-width:135px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+
+
+/* SundaLingo: permanent dark theme */
+:root{color-scheme:dark;--forest:#8ed4aa;--leaf:#72c99a;--cream:#18231e;--ink:#e5eee8;--muted:#9aaea1;--line:#2b3b32;--shadow-soft:0 12px 36px rgba(0,0,0,.22)}
+html,body{background:#101713;color:#e5eee8}
+body{color:var(--ink)}
+.sidebar{background:#151e19;border-color:#2b3b32}
+.brand-mark{background:#397c59;color:#f4fff7}
+.brand small,.crumb,.stat-card small,.level-info small,.progress-caption,.level-title p,.lesson-card small,.lesson-card span,.vocab-word span,.vocab-example small,.section-heading p,.profile-metrics span,.data-panel p,.result-count,.footer,.footer small{color:#91a397}
+.nav-item{color:#a7b8ac}
+.nav-item:hover,.nav-item.selected{background:#23392c;color:#a6e3ba}
+.sidebar-bottom{background:#20352a;color:#a6e3ba}
+.sidebar-bottom span{color:#9bb4a1}
+.topbar{background:#151e19e8;border-color:#2b3b32}
+.hero{background:#1c3025}
+.eyebrow{color:#9ac8a5}
+.hero h1 em{color:#a6e3ba}
+.hero p{color:#b1c4b6}
+.sun{background:#d7b86b}
+.hill-one{background:#527d5c}.hill-two{background:#365d45}
+.bird{color:#b7b77e}
+.stat-card,.panel,.lesson-card,.practice-card,.vocab-list,.achievement,.profile-panel,.lesson-modal{background:#18231e;border-color:#2b3b32;color:#e5eee8}
+.stat-icon.green{background:#203b2b;color:#9bdfb0}
+.stat-icon.orange{background:#3a2b20;color:#e8aa75}
+.stat-icon.yellow{background:#3b341f;color:#e7ce79}
+.stat-icon.blue{background:#202f40;color:#91b8e5}
+.progress-track,.level-mini,.lesson-progress{background:#29362e}
+.progress-track div,.level-mini div,.lesson-progress div{background:#72c99a}
+.level-row{border-color:#2b3b32}
+.level-1{background:#203b2b;color:#9bdfb0}.level-2{background:#3a2b20;color:#e8aa75}.level-3{background:#302943;color:#c1b0ef}
+.challenge-card{background:#382f1d;color:#e9d28d}
+.challenge-top{color:#e4c36e}.challenge-card h3{color:#f1e4bd}.challenge-card p{color:#c5b78f}.challenge-card button{color:#e9cd7c}
+.quote-card{background:#20372c}.quote-card>span{color:#a1c9ac}.quote-card h3{color:#b2e5c0}.quote-card p{color:#a5bca9}.quote-card button{color:#b2e5c0}
+.lesson-card:hover,.practice-card:hover{border-color:#5d9870;box-shadow:0 12px 36px rgba(0,0,0,.22)}
+.lesson-card.complete{background:#1c3024;border-color:#355b40}
+.lesson-number{background:#26372b;color:#a6e3ba}.lesson-card.complete .lesson-number{background:#2b4a34}
+.practice-icon.pink{background:#3a252a;color:#e49aa5}
+.notice{background:#202d24;color:#b2c4b6}
+.search-box{background:#18231e;border-color:#2b3b32;color:#9aada0}
+.search-box input{background:transparent;color:#e5eee8}
+.search-box input::placeholder{color:#829489}
+.vocab-tools select,.profile-panel select,.profile-panel input{background:#18231e;border-color:#2b3b32;color:#e5eee8}
+.vocab-row{border-color:#2b3b32}
+.tag.loma{background:#3b2b22;color:#e8ae7b}.tag.lemes{background:#302943;color:#c1b0ef}.tag.umum{background:#203b2b;color:#9bdfb0}
+.sound-btn{background:#26392d;color:#a6e3ba}
+.achievement-summary>div{background:#18231e;border-color:#2b3b32;color:#a6e3ba}
+.achievement-summary b{color:#e5eee8}.achievement-summary span{color:#91a397}
+.achievement-medal{background:#29352d}
+.avatar{background:#26392d}
+.profile-panel label{color:#a9b9ad}
+.profile-metrics{border-color:#2b3b32}.profile-metrics b{color:#e5eee8}
+.outline-btn,.danger-btn{background:#1b2821;border-color:#35473b;color:#a6e3ba}
+.danger-btn{color:#e18b8b;border-color:#563737}
+.lesson-overlay{background:#07100bd9}
+.lesson-modal-head{border-color:#2b3b32}
+.lesson-modal-head button{color:#a4b6a9}
+.lesson-body h2,.lesson-body h3{color:#e5eee8}
+.lesson-objective{color:#9aada0}
+.lesson-note{background:#20352a}
+.lesson-note b{color:#a6e3ba}.lesson-note p{color:#b1c4b6}
+.question-type{color:#9bb4a1}
+.answer-options button{background:#1c2922;border-color:#35473b;color:#e5eee8}
+.answer-options button.chosen{border-color:#83c99b;background:#20372a}
+.answer-options button:has(svg){border-color:#72b987;background:#203b2b;color:#a6e3ba}
+.feedback.right{background:#203b2b;color:#a6e3ba}
+.feedback.wrong{background:#3a2624;color:#efa49a}
+.lesson-footer{border-color:#2b3b32}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8ed4aa;outline-offset:2px}
+::selection{background:#397c59;color:#fff}
