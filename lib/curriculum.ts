@@ -38,6 +38,128 @@ const packs: { title: string; unit: string; level: 1 | 2 | 3; subtitle: string; 
 {title:"Nulis Paragraf",unit:"Menyusun Paragraf",level:3,subtitle:"Menulis dengan kalimat saling terhubung",objective:"Membangun paragraf pendek dengan urutan logis.",note:"Latihan menulis menerima beberapa variasi frasa. Periksa kembali kesesuaian ragam bahasa dan konteks.",words:[["kahiji","pertama","Kahiji, urang nyiapkeun buku.","Pertama, kita menyiapkan buku.","Umum"],["kadua","kedua","Kadua, urang maca téks.","Kedua, kita membaca teks.","Umum"],["saterusna","selanjutnya","Saterusna, urang nyieun kacindekan.","Selanjutnya, kita membuat kesimpulan.","Umum"],["sabab éta","oleh sebab itu","Sabab éta, urang kudu diajar.","Oleh sebab itu, kita harus belajar.","Umum"],["sanajan","meskipun","Sanajan hésé, abdi tetep diajar.","Meskipun sulit, saya tetap belajar.","Umum"],["tapi","tetapi","Abdi capé, tapi tetep sumanget.","Saya lelah, tetapi tetap semangat.","Loma"],["salian ti éta","selain itu","Salian ti éta, urang latihan nyarita.","Selain itu, kita berlatih berbicara.","Umum"],["ahirna","akhirnya","Ahirna tugas réngsé.","Akhirnya tugas selesai.","Umum"],["ku kituna","dengan demikian","Ku kituna, urang kudu taliti.","Dengan demikian, kita harus teliti.","Umum"],["mimitina","awalnya","Mimitina abdi teu ngartos.","Awalnya saya tidak mengerti.","Umum"]]},
 {title:"Budaya jeung Kahirupan Sunda",unit:"Budaya dan Kehidupan",level:3,subtitle:"Bahasa dalam konteks budaya",objective:"Memahami kosakata budaya dan kehidupan masyarakat.",note:"Tradisi Sunda beragam antardaerah dan keluarga. Jangan menganggap satu praktik mewakili seluruh masyarakat Sunda.",words:[["someah","ramah","Urang Sunda mindeng dikenal someah.","Orang Sunda sering dikenal ramah.","Umum"],["silih tulungan","saling membantu","Warga silih tulungan nalika aya kagiatan.","Warga saling membantu saat ada kegiatan.","Umum"],["saung","gazebo / bangunan kecil terbuka","Urang reureuh di saung.","Kita beristirahat di saung.","Umum"],["angklung","alat musik bambu angklung","Angklung dimaénkeun babarengan.","Angklung dimainkan bersama.","Umum"],["wayang golek","wayang golek","Wayang golek kaasup kasenian Sunda.","Wayang golek termasuk kesenian Sunda.","Umum"],["leuit","lumbung padi","Leuit dipaké nyimpen paré.","Lumbung digunakan menyimpan padi.","Umum"],["paré","padi","Paré dipanén nalika asak.","Padi dipanen ketika matang.","Umum"],["hajat","hajatan / acara","Kulawarga ngayakeun hajat.","Keluarga mengadakan hajatan.","Umum"],["kasenian","kesenian","Kasenian kudu diriksa.","Kesenian harus dijaga.","Umum"],["karuhun","leluhur","Carita karuhun diwariskeun turun-tumurun.","Cerita leluhur diwariskan turun-temurun.","Umum"]]},
 {title:"Ngobrol jeung Mahir",unit:"Percakapan Tingkat Lanjut",level:3,subtitle:"Menggabungkan kosakata dan konteks",objective:"Memilih ungkapan sesuai konteks sosial dan tujuan.",note:"Pada tingkat lanjut, kealamian ungkapan lebih penting daripada terjemahan kata demi kata. Diskusikan variasi dengan penutur Priangan.",words:[["sawangan","pandangan","Kumaha sawangan anjeun kana ieu masalah?","Bagaimana pandangan Anda terhadap masalah ini?","Lemes"],["ngawincik","merinci","Mangga diwincik deui kateranganana.","Silakan dirinci lagi penjelasannya.","Lemes"],["nimbang-nimbang","mempertimbangkan","Urang kedah nimbang-nimbang heula.","Kita harus mempertimbangkan dulu.","Umum"],["pamustunganana","pada akhirnya","Pamustunganana urang satuju.","Pada akhirnya kita setuju.","Umum"],["sawala","diskusi","Sawala lumangsung kalayan lancar.","Diskusi berlangsung lancar.","Umum"],["pangaruh","pengaruh","Éta gaduh pangaruh anu ageung.","Itu memiliki pengaruh besar.","Umum"],["sikep","sikap","Sikep someah penting dina komunikasi.","Sikap ramah penting dalam komunikasi.","Umum"],["ngajénan","menghargai","Urang kudu silih ngajénan.","Kita harus saling menghargai.","Umum"],["kasaluyuan","kesesuaian","Urang néangan kasaluyuan pamadegan.","Kita mencari kesesuaian pendapat.","Umum"],["kacindekan","kesimpulan","Hayu urang nyieun kacindekan.","Mari kita membuat kesimpulan.","Umum"]]}
+
+{title:"Partikel Paguneman Priangan",unit:"Partikel dan Nuansa Percakapan",level:3,subtitle:"Memahami mah, téh, gé, atuh, jeung euy",objective:"Memahami fungsi partikel dalam penekanan, topik, penegasan, ajakan, dan keakraban.",note:"Partikel tidak selalu memiliki padanan satu kata dalam bahasa Indonesia. Makna berubah menurut intonasi, posisi, hubungan penutur, dan konteks. Contoh memakai ragam percakapan Priangan; penggunaan lokal dapat bervariasi.",words:[
+["mah","penanda topik atau kontras","Ari kuring mah resep sangu tutug oncom.","Kalau saya sih suka nasi tutug oncom.","Loma"],
+["téh","penanda topik atau penegasan","Ieu téh buku ti perpustakaan.","Ini adalah buku dari perpustakaan.","Umum"],
+["gé","juga / pun","Manéhna gé rék milu.","Dia juga mau ikut.","Loma"],
+["atuh","penegas, bujukan, atau ajakan","Geura tuang atuh.","Ayo segera makan.","Loma"],
+["euy","seruan akrab untuk menarik perhatian","Kumaha damang, euy?","Apa kabar, kawan?","Loma"],
+["wé","saja","Diuk wé heula.","Duduk saja dulu.","Loma"],
+["waé","saja / terus saja","Antosan waé di dieu.","Tunggu saja di sini.","Loma"],
+["sih","partikel percakapan yang dipengaruhi bahasa Indonesia","Kumaha sih maksudna?","Bagaimana sih maksudnya?","Loma"],
+["mah kitu","kalau begitu / memang begitu (bergantung konteks)","Mun kitu mah urang angkat.","Kalau begitu, kita berangkat.","Loma"],
+["atuh nya","penegasan atau ajakan akrab","Isukan datang deui atuh nya.","Besok datang lagi ya.","Loma"]
+]},
+{title:"Kecap Gaul jeung Basa Akrab",unit:"Bahasa Gaul Priangan",level:3,subtitle:"Ungkapan akrab dalam tongkrongan",objective:"Mengenali ungkapan informal dan batas pemakaiannya.",note:"Bahasa gaul berubah cepat dan sangat dipengaruhi kelompok pertemanan. Daftar ini berisi ungkapan lisan yang dikenal di sebagian lingkungan Priangan, bukan standar resmi atau kosakata yang aman untuk semua lawan bicara.",words:[
+["euy","sapaan atau seruan akrab","Sok atuh, urang indit euy!","Ayo, kita berangkat, kawan!","Loma"],
+["cuy","sapaan sangat informal, dipengaruhi slang Indonesia","Kumaha, cuy?","Gimana, cuy?","Loma"],
+["keur naon?","sedang apa?","Keur naon maneh ayeuna?","Sedang apa kamu sekarang?","Loma"],
+["rék ka mana?","mau ke mana?","Ré k ka mana, euy?","Mau ke mana, kawan?","Loma"],
+["hayu","ayo","Hayu urang ngopi.","Ayo kita ngopi.","Loma"],
+["hayu atuh","ayo dong","Lamun geus siap, hayu atuh.","Kalau sudah siap, ayo dong.","Loma"],
+["keur mending","sedang lebih baik (ungkapan campuran, konteks informal)","Ayeuna mah keur mending kaayaanana.","Sekarang kondisinya sedang lebih baik.","Loma"],
+["bosen","bosan (bentuk lisan yang umum)","Bosen di imah waé.","Bosan di rumah terus.","Loma"],
+["lieur","pusing / bingung","Lieur ku tugas nu loba.","Pusing karena tugas yang banyak.","Loma"],
+["heureuy","bercanda","Ulah ambek, abdi ukur heureuy.","Jangan marah, saya cuma bercanda.","Loma"]
+]},
+{title:"Ekspresi Spontan Sapopoe",unit:"Reaksi dan Ekspresi Spontan",level:3,subtitle:"Merespons kejadian secara alami",objective:"Memilih ekspresi spontan sesuai emosi dan situasi.",note:"Ekspresi spontan sangat bergantung intonasi. Sebagian dapat terdengar ketus bila diucapkan kepada orang yang belum akrab.",words:[
+["meni","sangat / kok bisa begitu (penekanan)","Meni jauh pisan imahna!","Jauh sekali rumahnya!","Loma"],
+["geuning","ternyata","Geuning anjeun tos sumping.","Ternyata kamu sudah datang.","Loma"],
+["nya kitu","begitu ya","Nya kitu, ayeuna abdi ngartos.","Begitu ya, sekarang saya mengerti.","Loma"],
+["asa","terasa seperti / rasanya","Asa kungsi ningali ieu tempat.","Rasanya pernah melihat tempat ini.","Loma"],
+["piraku","masa iya","Piraku teu apal?","Masa tidak tahu?","Loma"],
+["atuh naha","lalu kenapa / kok begitu","Atuh naha teu bébéja ti tadi?","Lalu kenapa tidak bilang dari tadi?","Loma"],
+["duh","seruan kaget atau mengeluh","Duh, hilap mawa payung.","Aduh, lupa membawa payung.","Umum"],
+["waduh","seruan kaget, bentuk serapan","Waduh, hujan deui!","Waduh, hujan lagi!","Umum"],
+["sugan","kirain / saya kira","Sugan anjeun teu jadi sumping.","Saya kira kamu tidak jadi datang.","Loma"],
+["kabeneran","kebetulan","Kabeneran abdi aya di dieu.","Kebetulan saya ada di sini.","Umum"]
+]},
+{title:"Kecap Ganti jeung Wates Kasopanan",unit:"Pronomina dan Batas Kesopanan",level:3,subtitle:"Memilih kata ganti berdasarkan hubungan sosial",objective:"Membedakan kata ganti akrab, netral, dan berisiko terdengar kasar.",note:"Pemakaian kata ganti berbeda menurut keluarga, usia, kedekatan, dan daerah. Aing dan sia/manéh dapat terdengar kasar atau menantang di luar hubungan yang sangat akrab; jangan menganggapnya sebagai padanan netral aku/kamu.",words:[
+["abdi","saya (sopan)","Abdi badé naros, Pa.","Saya ingin bertanya, Pak.","Lemes"],
+["kuring","saya (loma)","Kuring rék balik heula.","Saya mau pulang dulu.","Loma"],
+["urang","saya/kita/orang, bergantung konteks","Urang indit ayeuna.","Kita berangkat sekarang.","Loma"],
+["aing","aku (sangat akrab/kasar dalam banyak konteks)","Aing geus bébéja ka manéhna.","Aku sudah memberi tahu dia.","Loma"],
+["anjeun","Anda/kamu (sopan atau netral-sopan)","Anjeun badé angkat iraha?","Anda akan berangkat kapan?","Lemes"],
+["maneh","kamu (akrab; dapat terdengar kasar)","Maneh rék milu?","Kamu mau ikut?","Loma"],
+["sia","kamu (kasar/menantang di banyak konteks)","Kecap ieu ulah dipaké ka jalma nu teu akrab.","Kata ini jangan dipakai kepada orang yang tidak akrab.","Loma"],
+["anjeunna","beliau/dia (bentuk hormat untuk orang lain)","Anjeunna nuju damel.","Beliau sedang bekerja.","Lemes"],
+["urang saréréa","kita semua","Urang saréréa kudu ngajaga kabersihan.","Kita semua harus menjaga kebersihan.","Umum"],
+["maranéhna","mereka","Maranéhna keur latihan kasenian.","Mereka sedang latihan kesenian.","Umum"]
+]},
+{title:"Candaan, Sindiran, jeung Heureuy",unit:"Humor dan Sindiran",level:3,subtitle:"Membaca maksud di balik ucapan",objective:"Mengenali candaan, sindiran ringan, dan risiko salah paham.",note:"Humor sangat kontekstual. Nada suara, ekspresi, kedekatan, dan situasi menentukan apakah ucapan terasa lucu atau menyakitkan. Hindari memakai sindiran kepada orang yang belum akrab.",words:[
+["heureuy","bercanda","Ulah dianggap serius, éta mah heureuy.","Jangan dianggap serius, itu hanya bercanda.","Loma"],
+["ngabodor","melucu / bercanda","Manéhna resep ngabodor jeung babaturanana.","Dia suka bercanda dengan teman-temannya.","Loma"],
+["ngaguyon","bergurau","Aranjeunna keur ngaguyon di buruan.","Mereka sedang bergurau di halaman.","Loma"],
+["nyindir","menyindir","Ulah nyindir batur di hareupeun balaréa.","Jangan menyindir orang di depan umum.","Loma"],
+["nyentil","menyentil / memberi kritik ringan","Omonganana siga nyentil kana kabiasaan urang.","Ucapannya seperti menyentil kebiasaan kita.","Loma"],
+["ngageuhgeuy","tertawa terbahak (variasi lisan; perlu konteks)","Barudak ngageuhgeuy ngadéngé carita éta.","Anak-anak tertawa terbahak mendengar cerita itu.","Loma"],
+["banyol","lelucon (serapan yang lazim)","Banyolna matak seuri.","Leluconnya membuat tertawa.","Umum"],
+["teu lucu","tidak lucu","Hapunten, éta mah teu lucu keur abdi.","Maaf, itu tidak lucu bagi saya.","Loma"],
+["ulah kitu atuh","jangan begitu dong","Ulah kitu atuh, batur bisa kasinggung.","Jangan begitu dong, orang lain bisa tersinggung.","Loma"],
+["ngan heureuy","cuma bercanda","Tenang, kuring ngan heureuy.","Tenang, saya cuma bercanda.","Loma"]
+]},
+{title:"Paguneman Natural di Luar Kelas",unit:"Percakapan Natural",level:3,subtitle:"Percakapan santai dari awal sampai akhir",objective:"Mengikuti alur obrolan, menyela dengan sopan, dan menutup percakapan.",note:"Dialog alami sering mencampur partikel dan bahasa Indonesia. Contoh di sini dibuat sebagai latihan ragam loma Priangan; penutur nyata dapat memilih bentuk berbeda.",words:[
+["kumaha damang?","apa kabar?","Kumaha damang ayeuna?","Apa kabar sekarang?","Umum"],
+["alhamdulillah","ungkapan syukur","Alhamdulillah, damang.","Alhamdulillah, sehat.","Umum"],
+["keur sibuk","sedang sibuk","Minggu ieu keur sibuk pisan.","Minggu ini sedang sibuk sekali.","Loma"],
+["teu pati","tidak terlalu","Teu pati jauh ti dieu.","Tidak terlalu jauh dari sini.","Loma"],
+["sakedap deui","sebentar lagi","Sakedap deui urang angkat.","Sebentar lagi kita berangkat.","Umum"],
+["sok waé","silakan saja (akrab)","Mun rék nyobaan, sok waé.","Kalau mau mencoba, silakan saja.","Loma"],
+["kumaha ceuk anjeun?","bagaimana menurutmu?","Kumaha ceuk anjeun ngeunaan ieu?","Bagaimana menurutmu tentang ini?","Loma"],
+["kitu deui","begitu juga","Abdi resep maca, kitu deui lanceuk.","Saya suka membaca, begitu juga kakak.","Umum"],
+["engké wé","nanti saja","Urang bahas engké wé.","Kita bahas nanti saja.","Loma"],
+["heueuh","iya (akrab)","Heueuh, urang antosan.","Iya, kita tunggu.","Loma"]
+]},
+{title:"Variasi Tutur Priangan",unit:"Variasi Dialek dan Tutur",level:3,subtitle:"Mengenali variasi wilayah tanpa menghakimi",objective:"Memahami bahwa pilihan kata dan pelafalan dapat berbeda antardaerah.",note:"Bandung, Garut, Tasikmalaya, Ciamis, Sumedang, dan wilayah Priangan lain memiliki variasi internal. Contoh ini menunjukkan perbedaan pilihan yang mungkin ditemui, bukan pemetaan eksklusif atau aturan mutlak tiap kota. Verifikasi lokal tetap penting.",words:[
+["ieu","ini","Ieu imah kuring.","Ini rumah saya.","Umum"],
+["kieu","begini","Kumaha carana? Kieu contona.","Bagaimana caranya? Begini contohnya.","Umum"],
+["kitu","begitu","Mun kitu, urang angkat.","Kalau begitu, kita berangkat.","Umum"],
+["kénéh","masih","Anjeunna kénéh di sakola.","Dia masih di sekolah.","Umum"],
+["kénéh kénéh","masih juga (pengulangan ekspresif)","Kénéh kénéh hujan ti tadi.","Masih saja hujan dari tadi.","Loma"],
+["sok","silakan / sering, tergantung konteks","Sok calik heula.","Silakan duduk dulu.","Umum"],
+["mangga","silakan (sopan)","Mangga lebet.","Silakan masuk.","Lemes"],
+["punten","permisi / maaf","Punten, bade ngalangkung.","Permisi, mau lewat.","Umum"],
+["teh","varian penulisan lisan dari téh dalam teks informal","Ieu teh nu dimaksud ku abdi.","Ini yang saya maksud.","Loma"],
+["mah","penanda topik yang lazim dalam percakapan","Ari ayeuna mah urang diajar.","Kalau sekarang, kita belajar.","Loma"]
+]},
+{title:"Ngadongeng jeung Narasi Mahir",unit:"Narasi dan Cerita Mahir",level:3,subtitle:"Membaca alur, suasana, dan sudut pandang",objective:"Memahami narasi lebih panjang dan ungkapan deskriptif.",note:"Kosakata naratif dapat berbeda menurut genre dan penutur. Fokus latihan adalah memahami fungsi kata dalam kalimat, bukan menghafal satu terjemahan tetap.",words:[
+["mimitina","mula-mula","Mimitina, manéhna teu yakin kana éta béja.","Mula-mula, dia tidak yakin pada kabar itu.","Umum"],
+["satuluyna","selanjutnya","Satuluyna, maranéhna mutuskeun pikeun indit.","Selanjutnya, mereka memutuskan untuk pergi.","Umum"],
+["tétéla","ternyata","Tétéla jalan ka lembur keur ditutup.","Ternyata jalan ke kampung sedang ditutup.","Umum"],
+["sanggeusna","setelah itu","Sanggeusna, urang mulang babarengan.","Setelah itu, kita pulang bersama.","Umum"],
+["sanajan kitu","meskipun begitu","Sanajan kitu, manéhna tetep usaha.","Meskipun begitu, dia tetap berusaha.","Umum"],
+["sabalikna","sebaliknya","Sabalikna, kaayaan ayeuna leuwih hadé.","Sebaliknya, keadaan sekarang lebih baik.","Umum"],
+["teu disangka-sangka","tidak disangka-sangka","Teu disangka-sangka, manéhna datang.","Tidak disangka-sangka, dia datang.","Umum"],
+["ngadadak","tiba-tiba","Hujan turun ngadadak.","Hujan turun tiba-tiba.","Umum"],
+["ngageugeuh","menetap/berdiam (periksa konteks lokal)","Kulawargana ngageugeuh di lembur éta.","Keluarganya menetap di kampung itu.","Umum"],
+["pungkasna","akhirnya / pada penutup","Pungkasna, carita éta mawa piwuruk.","Pada akhirnya, cerita itu membawa pesan.","Umum"]
+]},
+{title:"Pamadegan, Debat, jeung Argumentasi",unit:"Diskusi dan Argumentasi",level:3,subtitle:"Menyampaikan alasan dan menanggapi pendapat",objective:"Membangun argumen, menyatakan setuju atau tidak setuju, dan memberi alasan.",note:"Dalam diskusi, kesantunan tidak hanya ditentukan oleh kosakata lemes, tetapi juga cara menyampaikan alasan dan memberi ruang kepada lawan bicara.",words:[
+["pamadegan","pendapat","Numutkeun pamadegan abdi, ieu cara leuwih merenah.","Menurut pendapat saya, cara ini lebih tepat.","Lemes"],
+["sabab","sebab","Urang telat sabab hujan.","Kita terlambat karena hujan.","Umum"],
+["alesan","alasan","Naon alesanana anjeun teu satuju?","Apa alasan kamu tidak setuju?","Umum"],
+["satuju","setuju","Abdi satuju kana pamanggih éta.","Saya setuju dengan pendapat itu.","Umum"],
+["teu satuju","tidak setuju","Abdi teu satuju, nanging ngahargaan pamadegan anjeun.","Saya tidak setuju, tetapi menghargai pendapat Anda.","Umum"],
+["sabalikna","sebaliknya","Sabalikna, aya ogé sisi anu kudu ditimbang.","Sebaliknya, ada juga sisi yang perlu dipertimbangkan.","Umum"],
+["nurutkeun","menurut","Nurutkeun hasil sawala, ieu pilihan panghadéna.","Menurut hasil diskusi, ini pilihan terbaik.","Umum"],
+["bukti","bukti","Pamadegan kudu dirojong ku bukti.","Pendapat harus didukung bukti.","Umum"],
+["kacindekan","kesimpulan","Hayu urang tarik kacindekan babarengan.","Mari kita tarik kesimpulan bersama.","Umum"],
+["ngahargaan","menghargai","Urang kudu ngahargaan pamadegan batur.","Kita harus menghargai pendapat orang lain.","Umum"]
+]},
+{title:"Basa Digital jeung Pesen Akrab",unit:"Bahasa Digital dan Chat",level:3,subtitle:"Menulis pesan singkat dengan konteks yang tepat",objective:"Membaca dan menyusun pesan digital informal serta membedakan singkatan dan ragam baku.",note:"Bahasa chat sering mencampur bahasa Sunda, Indonesia, singkatan, dan emoji. Bentuknya tidak baku serta berbeda antar komunitas. Materi ini tidak menganggap ejaan chat sebagai ejaan resmi.",words:[
+["engké","nanti","Engké ku abdi dikirim.","Nanti saya kirim.","Loma"],
+["ayeuna","sekarang","Ayeuna keur di jalan.","Sekarang sedang di jalan.","Umum"],
+["tos","sudah (lemes)","Pesenna tos katampi.","Pesannya sudah diterima.","Lemes"],
+["acan","belum","Acan kabaca pesenna.","Pesannya belum terbaca.","Loma"],
+["punten, telat","maaf, terlambat","Punten, abdi rada telat.","Maaf, saya agak terlambat.","Umum"],
+["hatur nuhun pisan","terima kasih banyak","Hatur nuhun pisan tos ngabantosan.","Terima kasih banyak sudah membantu.","Lemes"],
+["sok atuh","silakan / ayo","Mun tos siap, sok atuh.","Kalau sudah siap, silakan.","Loma"],
+["teu nanaon","tidak apa-apa","Teu nanaon, engké wé.","Tidak apa-apa, nanti saja.","Loma"],
+["singgetan","singkatan","Dina chat, singgetan mindeng dipaké.","Dalam chat, singkatan sering digunakan.","Umum"],
+["campur kode","percampuran bahasa","Campur kode Sunda-Indonesia mindeng kapanggih dina chat.","Campur kode Sunda-Indonesia sering ditemukan dalam chat.","Umum"]
+]}
+
 ];
 
 export const lessons: Lesson[] = packs.map((p, i) => {
