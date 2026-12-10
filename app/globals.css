@@ -437,3 +437,55 @@ button:active:not(:disabled){transform:scale(.97)}
 .result-score-inner strong small{font:600 12px/1 'Poppins',sans-serif!important;color:#8da99a!important;letter-spacing:0}
 .result-score-inner span{display:block!important;margin:0!important;color:#9aada0!important;font-size:9px!important;line-height:1.2;letter-spacing:1.4px;text-align:center}
 @media(max-width:420px){.result-score{width:138px!important;height:138px!important}.result-score-inner strong{font-size:37px!important}}
+
+/* Phase 5: adaptive assessment */
+.phase-five{display:grid;gap:18px}
+.adaptive-test-intro{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;padding:25px;border:1px solid #365440;border-radius:18px;background:linear-gradient(125deg,#20352a,#1b2922)}
+.adaptive-test-art{position:relative;width:130px;height:130px;display:grid;place-items:center;border-radius:28px;background:radial-gradient(circle,#416d4d,#263c2e 72%);color:#b2e5c0}
+.adaptive-test-art>svg:last-child{position:absolute;right:18px;top:18px;color:#e7ce79}
+.adaptive-test-copy h2{margin:7px 0;color:#e5eee8;font:700 20px 'Poppins',sans-serif}
+.adaptive-test-copy p{max-width:650px;margin:0;color:#a2b5a7;font-size:11px;line-height:1.7}
+.adaptive-test-facts{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0 17px}
+.adaptive-test-facts span{display:flex;align-items:center;gap:6px;color:#a9dcb7;font-size:9px}
+.adaptive-test-copy .primary-btn{display:inline-flex;align-items:center;gap:8px}
+.adaptive-last-result{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid #365440}
+.adaptive-last-result small{font-size:8px;letter-spacing:1px;color:#91a497}
+.adaptive-last-result b{font:700 19px 'Poppins',sans-serif;color:#b2e5c0}
+.adaptive-last-result span{font-size:9px;color:#91a497}
+.adaptive-test-shell{max-width:760px;width:100%;margin:0 auto;padding:24px;border:1px solid #354b3a;border-radius:18px;background:#1b2922}
+.adaptive-test-top{display:flex;justify-content:space-between;gap:10px;color:#91a497;font-size:9px;font-weight:800;letter-spacing:1px}
+.adaptive-test-top b{color:#b2e5c0}
+.adaptive-test-progress{height:7px;margin:12px 0;background:#2b3b32;border-radius:20px;overflow:hidden}
+.adaptive-test-progress i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#5da978,#9bdfb0);transition:width .25s ease}
+.adaptive-test-scoreline{display:flex;flex-wrap:wrap;gap:15px;padding-bottom:15px;border-bottom:1px solid #2b3b32;color:#9aada0;font-size:9px}
+.adaptive-question{padding:22px 0 15px}
+.adaptive-question h2{margin:7px 0;color:#e5eee8;font:700 19px 'Poppins',sans-serif}
+.adaptive-question p{margin:0;color:#91a497;font-size:10px}
+.adaptive-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.adaptive-options button{min-height:53px;display:flex;align-items:center;gap:10px;padding:12px;border:1px solid #35473b;border-radius:12px;background:#202d24;color:#dce8df;text-align:left;font-size:11px;cursor:pointer}
+.adaptive-options button>span{width:25px;height:25px;flex:none;display:grid;place-items:center;border-radius:8px;background:#2b3b32;color:#a9dcb7;font-size:9px;font-weight:800}
+.adaptive-options button.selected{border-color:#79b88b;background:#263b2d}
+.adaptive-options button.correct{border-color:#66a879;background:#203a2a;color:#c8f0d1}
+.adaptive-options button.incorrect{border-color:#a35f56;background:#3a2826;color:#f0c0b8}
+.adaptive-options button:disabled{cursor:default}
+.adaptive-options button>svg{margin-left:auto;flex:none}
+.adaptive-explanation{margin-top:14px;padding:13px 15px;border:1px solid #3d5b45;border-radius:12px;background:#22352a}
+.adaptive-explanation.wrong{border-color:#70443e;background:#332523}
+.adaptive-explanation b{font-size:11px;color:#b2e5c0}
+.adaptive-explanation.wrong b{color:#f0b2a8}
+.adaptive-explanation p{margin:5px 0 0;color:#b6c7ba;font-size:10px;line-height:1.7}
+.adaptive-test-actions{display:flex;justify-content:flex-end;margin-top:18px}
+.adaptive-test-actions .primary-btn{display:flex;align-items:center;gap:8px}
+.adaptive-test-actions .primary-btn:disabled{opacity:.45;cursor:not-allowed}
+.adaptive-test-result{max-width:600px;width:100%;margin:0 auto;padding:28px;text-align:center;border:1px solid #365440;border-radius:18px;background:linear-gradient(145deg,#20352a,#1b2922)}
+.adaptive-test-result-icon{width:64px;height:64px;display:grid;place-items:center;margin:0 auto 14px;border-radius:20px;background:#2d4a35;color:#b2e5c0}
+.adaptive-test-result h2{margin:8px 0;color:#e5eee8;font:700 19px 'Poppins',sans-serif}
+.adaptive-test-final-score{display:flex;align-items:baseline;justify-content:center;gap:3px;margin:18px 0;color:#b2e5c0;font:800 54px 'Poppins',sans-serif}
+.adaptive-test-final-score small{font-size:16px;color:#91a497}
+.adaptive-test-result-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:18px 0}
+.adaptive-test-result-stats>div{display:grid;gap:5px;padding:13px 6px;border:1px solid #35473b;border-radius:12px;background:#202d24}
+.adaptive-test-result-stats b{font-size:15px;color:#b2e5c0}
+.adaptive-test-result-stats span{font-size:9px;color:#91a497}
+.adaptive-test-result>p{max-width:440px;margin:0 auto 18px;color:#91a497;font-size:9px;line-height:1.7}
+.adaptive-test-result .primary-btn{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:650px){.adaptive-test-intro{grid-template-columns:1fr;padding:18px}.adaptive-test-art{width:90px;height:90px;border-radius:22px}.adaptive-options{grid-template-columns:1fr}.adaptive-test-shell{padding:18px}.adaptive-test-result{padding:21px}.adaptive-test-result-stats{gap:5px}.adaptive-test-result-stats>div{padding:10px 4px}}
