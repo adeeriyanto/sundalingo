@@ -12,7 +12,19 @@ type Props = { progress: Progress; onSaveResult: (result: Attempt) => void };
 const levelLabel = (level: number) => ["", "Dasar", "Menengah", "Lanjutan"][level];
 
 export default function PhaseFive({ progress, onSaveResult }: Props) {
-  const pool = useMemo<Item[]>(() => lessons.flatMap((lesson) => lesson.questions.map((question) => ({ question, level: lesson.level, lessonTitle: lesson.title }))), []);
+  const pool = useMemo<Item[]>(() => lessons.flatMap((lesson) => {
+    const words = lesson.vocab;
+    return words.flatMap((word, index) => {
+      const distractors = words.filter((_, i) => i !== index);
+      const optionsFor = (answer: string, key: "indo" | "sunda" | "translation") => [answer, ...distractors.map((item) => item[key]).filter((value) => value !== answer).slice(0, 3)].sort((a, b) => a.localeCompare(b, "id"));
+      const questions: Question[] = [
+        { prompt: `Apa arti “${word.sunda}” dalam Bahasa Indonesia?`, answer: word.indo, options: optionsFor(word.indo, "indo"), explanation: `“${word.sunda}” berarti ${word.indo}. Contoh: ${word.example} (${word.translation})`, kind: "meaning" },
+        { prompt: `Apa terjemahan kalimat “${word.example}”?`, answer: word.translation, options: optionsFor(word.translation, "translation"), explanation: `Kalimat “${word.example}” berarti “${word.translation}”.`, kind: "translate" },
+        { prompt: `Ungkapan Sunda mana yang berarti “${word.indo}”?`, answer: word.sunda, options: optionsFor(word.sunda, "sunda"), explanation: `Ungkapan yang tepat adalah “${word.sunda}”. Contoh: ${word.example} (${word.translation})`, kind: "context" },
+      ];
+      return questions.map((question) => ({ question, level: lesson.level, lessonTitle: lesson.title }));
+    });
+  }), []);
   const [running, setRunning] = useState(false);
   const [current, setCurrent] = useState<Item | null>(null);
   const [used, setUsed] = useState<string[]>([]);
@@ -53,8 +65,8 @@ export default function PhaseFive({ progress, onSaveResult }: Props) {
     const ok = selected === current.question.answer;
     const nextLevel = (ok && streak + 1 >= 2 ? Math.min(3, level + 1) : !ok ? Math.max(1, level - 1) : level) as 1 | 2 | 3;
     if (number >= 10) {
-      const finalCorrect = correct;
-      const result: Attempt = { score: Math.round((finalCorrect / 10) * 100), total: 10, level, completedAt: new Date().toISOString() };
+      const finalCorrect = correct + (ok ? 1 : 0);
+      const result: Attempt = { score: Math.round((finalCorrect / 10) * 100), total: 10, level: nextLevel, completedAt: new Date().toISOString() };
       setFinished(result); setRunning(false); setCurrent(null); onSaveResult(result); return;
     }
     const nextUsed = [...used, current.question.prompt];
@@ -75,8 +87,8 @@ export default function PhaseFive({ progress, onSaveResult }: Props) {
 
       {!running && !finished && <div className="adaptive-test-intro panel">
         <div className="adaptive-test-art"><Brain size={52}/><Sparkles size={20}/></div>
-        <div className="adaptive-test-copy"><span className="eyebrow">10 SOAL · LEVEL DINAMIS</span><h2>Ukur kemampuan Bahasa Sundamu</h2><p>Tes dimulai dari level rekomendasi, lalu bergerak ke materi lebih mudah atau lebih menantang berdasarkan jawabanmu.</p>
-          <div className="adaptive-test-facts"><span><CircleHelp size={15}/> 10 pertanyaan</span><span><Gauge size={15}/> 3 tingkat kesulitan</span><span><Brain size={15}/> Penyesuaian langsung</span></div>
+        <div className="adaptive-test-copy"><span className="eyebrow">10 SOAL · 3 FORMAT · LEVEL DINAMIS</span><h2>Ukur kemampuan Bahasa Sundamu</h2><p>Bank soal memadukan arti kosakata, terjemahan kalimat, dan pemilihan ungkapan. Tes dimulai dari level rekomendasi, lalu menyesuaikan tingkat kesulitan berdasarkan jawabanmu.</p>
+          <div className="adaptive-test-facts"><span><CircleHelp size={15}/> 10 pertanyaan acak</span><span><Gauge size={15}/> 3 tingkat kesulitan</span><span><Brain size={15}/> 3 format soal</span></div>
           <button className="primary-btn" onClick={start}>Mulai tes adaptif <ArrowRight size={17}/></button>
         </div>
         {best && <div className="adaptive-last-result"><small>HASIL TERAKHIR TERSIMPAN</small><b>{best.score}/100</b><span>Level akhir: {levelLabel(best.level)}</span></div>}
@@ -96,7 +108,7 @@ export default function PhaseFive({ progress, onSaveResult }: Props) {
         <div className="adaptive-test-result-icon"><Trophy size={38}/></div><span className="eyebrow">HASIL TES ADAPTIF</span><h2>{finalScore>=80?"Hebat! Kemampuanmu kuat.":finalScore>=60?"Fondasinya mulai terbentuk.":"Terus berlatih, kamu sedang berkembang."}</h2>
         <div className="adaptive-test-final-score">{finalScore}<small>/100</small></div>
         <div className="adaptive-test-result-stats"><div><b>{finished.score/10}</b><span>Jawaban benar</span></div><div><b>{10-finished.score/10}</b><span>Jawaban salah</span></div><div><b>{levelLabel(finished.level)}</b><span>Level akhir</span></div></div>
-        <p>Level akhir menunjukkan tingkat kesulitan yang berhasil dicapai selama tes, bukan sertifikasi kemampuan resmi.</p>
+        <p>Level akhir menunjukkan tingkat kesulitan yang berhasil dicapai selama tes, bukan sertifikasi kemampuan resmi. Nilai dihitung dari seluruh 10 jawaban, termasuk jawaban terakhir.</p>
         <button className="primary-btn" onClick={start}><RotateCcw size={16}/> Ulangi tes</button>
       </div>}
     </section>
