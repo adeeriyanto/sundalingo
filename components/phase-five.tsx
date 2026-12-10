@@ -63,7 +63,7 @@ export default function PhaseFive({ progress, onSaveResult }: Props) {
   const advance = () => {
     if (!current) return;
     const ok = selected === current.question.answer;
-    const nextLevel = (ok && streak + 1 >= 2 ? Math.min(3, level + 1) : !ok ? Math.max(1, level - 1) : level) as 1 | 2 | 3;
+    const nextLevel = (ok && streak >= 2 ? Math.min(3, level + 1) : !ok ? Math.max(1, level - 1) : level) as 1 | 2 | 3;
     if (number >= 10) {
       const finalCorrect = correct + (ok ? 1 : 0);
       const result: Attempt = { score: Math.round((finalCorrect / 10) * 100), total: 10, level: nextLevel, completedAt: new Date().toISOString() };
@@ -91,7 +91,7 @@ export default function PhaseFive({ progress, onSaveResult }: Props) {
           <div className="adaptive-test-facts"><span><CircleHelp size={15}/> 10 pertanyaan acak</span><span><Gauge size={15}/> 3 tingkat kesulitan</span><span><Brain size={15}/> 3 format soal</span></div>
           <button className="primary-btn" onClick={start}>Mulai tes adaptif <ArrowRight size={17}/></button>
         </div>
-        {best && <div className="adaptive-last-result"><small>HASIL TERAKHIR TERSIMPAN</small><b>{best.score}/100</b><span>Level akhir: {levelLabel(best.level)}</span></div>}
+        {best && <div className="adaptive-last-result"><small>NILAI TERBAIK TERSIMPAN</small><b>{best.score}/100</b><span>Level akhir: {levelLabel(best.level)}</span></div>}
       </div>}
 
       {running && current && <div className="adaptive-test-shell panel">
