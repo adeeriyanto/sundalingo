@@ -1128,3 +1128,64 @@ button:active:not(:disabled){transform:scale(.97)}
  .result-score{width:156px!important;height:156px!important}
  .result-score-inner strong{font-size:38px!important}
 }
+
+
+/* Enlarge the inner score disc substantially */
+.result-score{
+ position:relative!important;
+ width:172px!important;
+ height:172px!important;
+ padding:0!important;
+ display:block!important;
+ overflow:visible!important;
+ box-sizing:border-box!important;
+}
+.result-score-inner{
+ position:absolute!important;
+ top:50%!important;
+ left:50%!important;
+ transform:translate(-50%,-50%)!important;
+ width:142px!important;
+ height:142px!important;
+ min-width:142px!important;
+ min-height:142px!important;
+ max-width:none!important;
+ max-height:none!important;
+ box-sizing:border-box!important;
+ padding:12px!important;
+ border-radius:50%!important;
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ gap:8px!important;
+ overflow:visible!important;
+}
+.result-score-inner strong{
+ width:100%!important;
+ display:flex!important;
+ flex-direction:row!important;
+ align-items:baseline!important;
+ justify-content:center!important;
+ gap:2px!important;
+ font-size:42px!important;
+ line-height:1!important;
+ letter-spacing:-1.4px!important;
+ white-space:nowrap!important;
+}
+.result-score-inner strong small{font-size:14px!important;line-height:1!important}
+.result-score-inner span{
+ width:100%!important;
+ display:block!important;
+ margin:0!important;
+ font-size:10px!important;
+ line-height:1.2!important;
+ letter-spacing:1px!important;
+ text-align:center!important;
+ white-space:nowrap!important;
+}
+@media(max-width:420px){
+ .result-score{width:172px!important;height:172px!important}
+ .result-score-inner{width:142px!important;height:142px!important;min-width:142px!important;min-height:142px!important}
+ .result-score-inner strong{font-size:42px!important}
+}
