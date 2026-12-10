@@ -79,7 +79,7 @@ export default function PhaseFour({ progress, vocabulary, onStartLesson, onRevie
 
       <div className="adaptive-grid">
         <div className="panel adaptive-panel">
-          <div className="adaptive-panel-heading"><div><span className="eyebrow">FOCUS AREA</span><h2>Materi yang perlu diperkuat</h2></div><ChartNoAxesColumnIncreasing /></div>
+          <div className="adaptive-panel-heading"><div><span className="eyebrow">FOCUS AREA</span><h2>Materi yang perlu diperkuat</h2></div><BarChart3 /></div>
           {insights.weakLessons.length ? <div className="adaptive-weak-list">{insights.weakLessons.slice(0, 5).map(({ lesson, mistakes }) => (
             <div className="adaptive-weak-row" key={lesson.id}>
               <div><b>{lesson.title}</b><small>{lesson.unit} · Level {lesson.level}</small></div>
