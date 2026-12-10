@@ -1052,3 +1052,29 @@ button:active:not(:disabled){transform:scale(.97)}
  color:#244a30!important;
  border-color:#6b9f75!important;
 }
+
+
+/* Typography +1 step for Undak-Usuk and Menyimak */
+.phase-six .section-heading h1,.phase-seven .section-heading h1{font-size:clamp(25px,2.5vw,32px)}
+.phase-six .section-heading p,.phase-seven .section-heading p{font-size:14px}
+.phase-six .register-hero h2,.phase-seven .listening-hero h2{font-size:19px}
+.phase-six .register-hero p,.phase-seven .listening-hero p{font-size:13px}
+.phase-six .register-context h2,.phase-seven .listening-context h2{font-size:19px}
+.phase-six .register-context p,.phase-seven .listening-context p{font-size:13px;line-height:1.65}
+.phase-six .register-context .eyebrow,.phase-seven .listening-context .eyebrow{font-size:11px}
+.phase-six .register-question>b,.phase-seven .listening-question>b{font-size:16px!important;line-height:1.65!important}
+.phase-six .register-options button,.phase-seven .listening-options button{font-size:14px;line-height:1.6}
+.phase-six .register-options button>span,.phase-seven .listening-options button>span{font-size:12px}
+.phase-six .register-progress-head,.phase-seven .listening-top{font-size:11px}
+.phase-six .register-feedback>b,.phase-seven .listening-feedback>b{font-size:14px}
+.phase-six .register-feedback p,.phase-seven .listening-feedback p,
+.phase-six .register-feedback small,.phase-seven .listening-feedback small{font-size:13px;line-height:1.6}
+.phase-seven .listening-player-copy b{font-size:14px}
+.phase-seven .listening-player-copy small{font-size:12px}
+.phase-seven .listening-speed{font-size:13px}
+.phase-seven .listening-speed button{font-size:12px}
+.phase-six .register-note p,.phase-seven .listening-note p{font-size:12px;line-height:1.6}
+@media(max-width:560px){
+ .phase-six .register-options button,.phase-seven .listening-options button{font-size:13px}
+ .phase-six .register-question>b,.phase-seven .listening-question>b{font-size:15px!important}
+}
