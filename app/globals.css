@@ -363,3 +363,13 @@ button:active:not(:disabled){transform:scale(.97)}
 .reset-progress-bottom .danger-btn{flex:none;justify-content:center;background:#512d2a;border:1px solid #8b4c44;color:#ffd0c8}
 .reset-progress-bottom .danger-btn:hover{background:#63352f}
 @media(max-width:600px){.reset-progress-section{padding:15px}.reset-progress-details ul{grid-template-columns:1fr;gap:5px}.reset-progress-bottom{align-items:stretch;flex-direction:column}.reset-progress-bottom .danger-btn{width:100%}}
+
+
+/* Reset area: full-width section below profile and backup panels */
+.reset-progress-section{width:100%;max-width:none;margin:22px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.reset-progress-heading{min-width:0}
+.reset-progress-details ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reset-progress-bottom{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:stretch}
+.reset-progress-bottom>span{max-width:none}
+.reset-progress-bottom .danger-btn{width:100%;margin:0;min-height:46px}
+@media(max-width:600px){.reset-progress-section{padding:16px}.reset-progress-details ul{grid-template-columns:1fr}.reset-progress-bottom{display:grid;grid-template-columns:minmax(0,1fr)}.reset-progress-bottom .danger-btn{width:100%}}
