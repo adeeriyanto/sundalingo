@@ -609,3 +609,36 @@ button:active:not(:disabled){transform:scale(.97)}
 .listening-note svg{flex:none;color:#5b9164}
 .listening-note p{margin:0;font-size:9px;line-height:1.7}
 @media(max-width:650px){.listening-hero{grid-template-columns:1fr;padding:18px}.listening-hero-icon{width:60px;height:60px;border-radius:17px}.listening-card{padding:16px}.listening-player{flex-wrap:wrap}.listening-player-copy{min-width:calc(100% - 65px)}.listening-player .listen-button{width:100%;justify-content:center}.listening-options{grid-template-columns:1fr}.listening-review{grid-template-columns:1fr}.listening-result{padding:19px}}
+
+/* Sidebar navigation: independently scrollable on desktop and mobile */
+.sidebar{
+ height:100vh;
+ height:100dvh;
+ overflow:hidden;
+ min-height:0;
+}
+.sidebar .brand{flex:0 0 auto;padding-bottom:22px}
+.sidebar nav{
+ display:flex;
+ flex:1 1 auto;
+ flex-direction:column;
+ gap:6px;
+ min-height:0;
+ overflow-y:auto;
+ overflow-x:hidden;
+ overscroll-behavior:contain;
+ scrollbar-width:thin;
+ scrollbar-color:#557b62 transparent;
+ padding:2px 5px 12px 0;
+}
+.sidebar nav::-webkit-scrollbar{width:6px}
+.sidebar nav::-webkit-scrollbar-track{background:transparent}
+.sidebar nav::-webkit-scrollbar-thumb{background:#557b62;border-radius:20px}
+.sidebar nav::-webkit-scrollbar-thumb:hover{background:#79a887}
+.sidebar .nav-item{flex:0 0 48px;width:100%}
+.sidebar .sidebar-bottom{flex:0 0 auto;margin-top:10px}
+.sidebar .version{flex:0 0 auto;padding-top:12px}
+@media(max-width:760px){
+ .sidebar{height:100vh;height:100dvh;overflow:hidden}
+ .sidebar nav{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+}
