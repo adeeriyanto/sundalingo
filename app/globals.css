@@ -1000,3 +1000,55 @@ button:active:not(:disabled){transform:scale(.97)}
  .phase-six .register-question,.phase-seven .listening-question{padding:15px!important}
  .phase-six .register-options button,.phase-seven .listening-options button{font-size:11px}
 }
+
+
+/* Softer muted-sage surfaces: avoid stark white panels */
+.phase-six .register-hero,
+.phase-seven .listening-hero{
+ background:#dce8d9!important;
+ border-color:#b8cbb8!important;
+}
+.phase-six .register-context,
+.phase-seven .listening-context{
+ background:#d4e1d2!important;
+ border-color:#aebfae!important;
+}
+.phase-six .register-question,
+.phase-seven .listening-question{
+ background:#dce7d9!important;
+ border-color:#aebfae!important;
+}
+.phase-six .register-options button,
+.phase-seven .listening-options button{
+ background:#e4ece1!important;
+ color:#263c30!important;
+ border-color:#b3c5b3!important;
+}
+.phase-six .register-options button>span,
+.phase-seven .listening-options button>span{
+ background:#c8d9c7!important;
+ color:#285b39!important;
+}
+.phase-six .register-options button:hover:not(:disabled),
+.phase-seven .listening-options button:hover:not(:disabled){
+ background:#d2e2d0!important;
+ border-color:#6f9876!important;
+}
+.phase-six .register-options button.right,
+.phase-seven .listening-options button.right{
+ background:#c4dfc5!important;
+ color:#174d2b!important;
+ border-color:#579366!important;
+}
+.phase-six .register-options button.wrong,
+.phase-seven .listening-options button.wrong{
+ background:#efd7d1!important;
+ color:#7c3029!important;
+ border-color:#bd766b!important;
+}
+.phase-six .register-options button.selected,
+.phase-seven .listening-options button.selected{
+ background:#cbdcc9!important;
+ color:#244a30!important;
+ border-color:#6b9f75!important;
+}
