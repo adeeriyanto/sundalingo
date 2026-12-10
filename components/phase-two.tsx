@@ -155,7 +155,7 @@ export default function PhaseTwo() {
           <h3>{turn.prompt}</h3>
           <div className="conversation-choices">{turn.choices.map((choice, index) => <button key={choice.text} disabled={selectedChoice !== null} className={selectedChoice === index ? (choice.correct ? "right" : "wrong") : ""} onClick={() => chooseConversation(index)}>{choice.text}</button>)}</div>
           {selectedChoice !== null && <div className={"conversation-feedback " + (turn.choices[selectedChoice].correct ? "right" : "wrong")}><b>{turn.choices[selectedChoice].correct ? "Leres! Pilihan tepat." : "Can kirang merenah. Coba perhatikan konteksnya."}</b><span>{turn.choices[selectedChoice].response}</span><small>{turn.choices[selectedChoice].explanation}</small></div>}
-          <div className="phase-two-actions">{selectedChoice === null ? <button className="primary-btn" disabled>Choose a response</button> : <button className="primary-btn" onClick={() => { if (turnIndex === scenario.turns.length - 1) setConversationDone(true); else nextConversation(); }}>{turnIndex === scenario.turns.length - 1 ? "Selesai" : "Situasi berikutnya"} <ChevronRight size={16}/></button>}</div>
+          <div className="phase-two-actions">{selectedChoice === null ? <button className="primary-btn" disabled>Choose a response</button> : <button className="primary-btn" onClick={() => { submitConversation(); nextConversation(); }}>{turnIndex === scenario.turns.length - 1 ? "Selesai" : "Situasi berikutnya"} <ChevronRight size={16}/></button>}</div>
         </div>}
       </div>}
 
