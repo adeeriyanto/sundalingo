@@ -1189,3 +1189,73 @@ button:active:not(:disabled){transform:scale(.97)}
  .result-score-inner{width:142px!important;height:142px!important;min-width:142px!important;min-height:142px!important}
  .result-score-inner strong{font-size:42px!important}
 }
+
+
+/* Rebuild result score as two concentric circles using grid, not absolute positioning */
+.result-score{
+ width:172px!important;
+ height:172px!important;
+ min-width:172px!important;
+ min-height:172px!important;
+ padding:0!important;
+ display:grid!important;
+ place-items:center!important;
+ position:relative!important;
+ overflow:visible!important;
+ border-radius:50%!important;
+ box-sizing:border-box!important;
+}
+.result-score-inner{
+ position:static!important;
+ inset:auto!important;
+ transform:none!important;
+ width:142px!important;
+ height:142px!important;
+ min-width:142px!important;
+ min-height:142px!important;
+ max-width:142px!important;
+ max-height:142px!important;
+ aspect-ratio:1/1!important;
+ flex:0 0 142px!important;
+ box-sizing:border-box!important;
+ margin:0!important;
+ padding:12px!important;
+ border-radius:50%!important;
+ background:#18231e!important;
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ gap:8px!important;
+ overflow:visible!important;
+}
+.result-score-inner strong{
+ display:flex!important;
+ flex:0 0 auto!important;
+ align-items:baseline!important;
+ justify-content:center!important;
+ width:100%!important;
+ margin:0!important;
+ padding:0!important;
+ font:800 42px/1 'Poppins',sans-serif!important;
+ letter-spacing:-1.4px!important;
+ white-space:nowrap!important;
+}
+.result-score-inner strong small{font:600 14px/1 'Poppins',sans-serif!important}
+.result-score-inner span{
+ display:block!important;
+ flex:0 0 auto!important;
+ width:100%!important;
+ margin:0!important;
+ padding:0!important;
+ font-size:10px!important;
+ line-height:1.2!important;
+ letter-spacing:1px!important;
+ text-align:center!important;
+ white-space:nowrap!important;
+}
+@media(max-width:420px){
+ .result-score{width:172px!important;height:172px!important;min-width:172px!important;min-height:172px!important}
+ .result-score-inner{width:142px!important;height:142px!important;min-width:142px!important;min-height:142px!important;flex-basis:142px!important}
+ .result-score-inner strong{font-size:42px!important}
+}
