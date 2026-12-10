@@ -1,8 +1,8 @@
 "use client";
 
 import { useMemo, useState, type Dispatch, type SetStateAction } from "react";
-import { BookOpen, CalendarDays, CheckCircle2, ChevronRight, ClipboardCheck, Brain, Notebook, RotateCcw, Target, XCircle } from "lucide-react";
-import { allVocabulary, lessons, type Vocab } from "@/lib/curriculum";
+import { BookOpen, CalendarDays, CheckCircle2, ChevronRight, ClipboardCheck, Brain, Notebook, RotateCcw, Target } from "lucide-react";
+import { lessons, type Vocab } from "@/lib/curriculum";
 import { isAccepted, type Progress } from "@/lib/progress";
 
 type LearningVocab = Vocab & { lessonId: number };
@@ -57,7 +57,8 @@ export default function PhaseOne({ progress, setProgress, vocabulary }: Props) {
       const key = promptFor(item.sunda);
       const card = progress.reviewCards?.[key];
       const isDue = card ? card.due <= today() : !masteredSet.has(key);
-      return isDue || mistakeSet.has(key) || mistakeSet.has(item.sunda);
+      const needsMistakeReview = (mistakeSet.has(key) || mistakeSet.has(item.sunda)) && (!card || card.due <= today());
+      return isDue || needsMistakeReview;
     }).sort((a, b) => {
       const aMistake = mistakeSet.has(promptFor(a.sunda)) ? 0 : 1;
       const bMistake = mistakeSet.has(promptFor(b.sunda)) ? 0 : 1;
