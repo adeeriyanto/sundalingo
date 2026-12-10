@@ -55,7 +55,7 @@ const packs: { title: string; unit: string; level: 1 | 2 | 3; subtitle: string; 
 ["euy","sapaan atau seruan akrab","Sok atuh, urang indit euy!","Ayo, kita berangkat, kawan!","Loma"],
 ["cuy","sapaan sangat informal, dipengaruhi slang Indonesia","Kumaha, cuy?","Gimana, cuy?","Loma"],
 ["keur naon?","sedang apa?","Keur naon maneh ayeuna?","Sedang apa kamu sekarang?","Loma"],
-["rék ka mana?","mau ke mana?","Ré k ka mana, euy?","Mau ke mana, kawan?","Loma"],
+["rék ka mana?","mau ke mana?","Rék ka mana, euy?","Mau ke mana, kawan?","Loma"],
 ["hayu","ayo","Hayu urang ngopi.","Ayo kita ngopi.","Loma"],
 ["hayu atuh","ayo dong","Lamun geus siap, hayu atuh.","Kalau sudah siap, ayo dong.","Loma"],
 ["keur mending","sedang lebih baik (ungkapan campuran, konteks informal)","Ayeuna mah keur mending kaayaanana.","Sekarang kondisinya sedang lebih baik.","Loma"],
