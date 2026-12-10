@@ -11,7 +11,7 @@ const badgeRules = [
   { id:"five-lessons", title:"Rajin Diajar", desc:"Selesaikan 5 lesson.", icon:"📚", test:(p:Progress)=>p.completed.length>=5 },
   { id:"ten-lessons", title:"Pangumbara", desc:"Selesaikan 10 lesson.", icon:"🧭", test:(p:Progress)=>p.completed.length>=10 },
   { id:"twenty-lessons", title:"Pangaweruh", desc:"Selesaikan 20 lesson.", icon:"🎓", test:(p:Progress)=>p.completed.length>=20 },
-  { id:"all-lessons", title:"Ahli Basa Sunda", desc:"Selesaikan seluruh 30 lesson.", icon:"🏆", test:(p:Progress)=>p.completed.length>=30 },
+  { id:"all-lessons", title:"Ahli Basa Sunda", desc:"Selesaikan seluruh 45 lesson.", icon:"🏆", test:(p:Progress)=>p.completed.length>=45 },
   { id:"vocab-25", title:"Koléktor Kecap", desc:"Kuasai 25 kosakata.", icon:"💎", test:(p:Progress)=>p.mastered.length>=25 },
   { id:"vocab-100", title:"Kamus Hirup", desc:"Kuasai 100 kosakata.", icon:"📖", test:(p:Progress)=>p.mastered.length>=100 },
   { id:"streak-3", title:"Konsisten", desc:"Capai streak 3 hari.", icon:"🔥", test:(p:Progress)=>p.streak>=3 },
@@ -74,8 +74,8 @@ export default function PhaseThree({ progress, onLearn, onReview }:Props) {
     <div className="phase-three-panel path-panel">
       <div className="phase-three-heading"><div><span className="eyebrow">PETA KURIKULUM</span><h2>Perjalanan 3 tahap</h2></div><Star/></div>
       <div className="gamified-path">
-        {[{n:"01",name:"Dasar",desc:"Sapaan, perkenalan, angka, dan percakapan harian.",count:10},{n:"02",name:"Menengah",desc:"Situasi sosial, aktivitas, waktu, dan cerita.",count:10},{n:"03",name:"Lanjutan",desc:"Undak-usuk basa, konteks, dan ekspresi lebih luas.",count:10}].map((unit,i)=>{
-          const complete=progress.completed.filter(id=>id>(i*10)&&id<=((i+1)*10)).length;
+        {[{n:"01",name:"Dasar",desc:"Sapaan, perkenalan, angka, dan percakapan harian.",count:12},{n:"02",name:"Menengah",desc:"Situasi sosial, aktivitas, waktu, dan cerita.",count:13},{n:"03",name:"Lanjutan",desc:"Undak-usuk basa, babasan, budaya, dan percakapan mahir.",count:10},{n:"04",name:"Mahir",desc:"Partikel Priangan, ekspresi spontan, humor, narasi, dan argumentasi.",count:5},{n:"05",name:"Gaul Priangan",desc:"Bahasa tongkrongan, percakapan natural, variasi tutur, dan bahasa digital.",count:5}].map((unit,i)=>{
+          const ranges=[[1,12],[13,25],[26,35],[36,40],[41,45]]; const [from,to]=ranges[i]; const complete=progress.completed.filter(id=>id>=from&&id<=to).length;
           return <div className="gamified-unit" key={unit.n}><div className={"gamified-unit-number unit-"+i}>{complete===10?<CheckCircle2/>:unit.n}</div><div className="gamified-unit-copy"><div><b>{unit.name}</b><small>{complete}/{unit.count} lesson selesai</small></div><p>{unit.desc}</p><div className="daily-progress-track"><i style={{width:complete/unit.count*100+"%"}}/></div></div><span className="unit-status">{complete===10?"Tuntas":complete>0?"Berjalan":i===0?"Mulai":"Terkunci"}</span></div>
         })}
       </div>
