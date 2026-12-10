@@ -133,3 +133,17 @@ button:active:not(:disabled){transform:scale(.97)}
 @keyframes number-pop{from{transform:translateY(9px);opacity:0}to{transform:translateY(0);opacity:1}}
 @keyframes stat-rise{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
 @media(max-width:420px){.result-card{padding:24px 18px}.result-score{width:138px;height:138px}.result-stat{min-height:96px}}
+
+.reset-progress-box{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px;margin-top:18px;border:1px solid #563737;border-radius:14px;background:#2a2020}
+.reset-progress-copy{display:grid;gap:5px;min-width:0}
+.reset-progress-copy b{font-size:13px;color:#efc1b9}
+.reset-progress-copy span{font-size:11px;line-height:1.6;color:#c2a5a1}
+.reset-progress-box .danger-btn{flex-shrink:0}
+.reset-confirm-card{width:min(430px,100%);padding:28px;border:1px solid #563737;border-radius:22px;background:#18231e;color:#e5eee8;box-shadow:0 25px 90px #0008;text-align:center;animation:modal-in .28s cubic-bezier(.2,.8,.2,1) both}
+.reset-confirm-icon{width:54px;height:54px;display:grid;place-items:center;margin:0 auto 14px;border-radius:17px;background:#3a2624;color:#efa49a}
+.reset-confirm-card h2{font:700 23px 'Poppins',sans-serif;margin:8px 0}
+.reset-confirm-card p{font-size:12px;line-height:1.7;color:#a9b9ad;margin:0 0 22px}
+.reset-confirm-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.reset-confirm-actions button{justify-content:center}
+.reset-confirm-actions .danger-btn{background:#482a28;border-color:#76423d;color:#ffc0b5}
+@media(max-width:520px){.reset-progress-box{align-items:stretch;flex-direction:column}.reset-progress-box .danger-btn{width:100%;justify-content:center}.reset-confirm-card{padding:23px 19px}}
