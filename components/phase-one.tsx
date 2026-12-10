@@ -83,7 +83,7 @@ export default function PhaseOne({ progress, setProgress, vocabulary }: Props) {
     if (correct) setReviewCorrect((count) => count + 1);
     setProgress((previous) => {
       const oldCard = previous.reviewCards?.[key] ?? { due: today(), interval: 0, repetitions: 0 };
-      const interval = correct ? (oldCard.interval === 0 ? 1 : oldCard.interval === 1 ? 3 : oldCard.interval === 3 ? 7 : Math.min(oldCard.interval * 2, 60)) : 1;
+      const interval = correct ? (oldCard.repetitions === 0 ? 1 : oldCard.interval === 1 ? 3 : oldCard.interval === 3 ? 7 : Math.min(oldCard.interval * 2, 60)) : 1;
       const dueDate = new Date();
       dueDate.setDate(dueDate.getDate() + interval);
       return {
