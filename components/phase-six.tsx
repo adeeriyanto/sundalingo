@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { ArrowRight, CheckCircle2, MessageCircle, RotateCcw, ShieldCheck, Sparkles, XCircle } from "lucide-react";
 
 type Option = { text: string; correct: boolean; feedback: string };
@@ -56,7 +56,7 @@ export default function PhaseSix(){
    <div className="register-progress-head"><span>SITUASI {index+1} DARI {scenarios.length}</span><span>{score} benar</span></div>
    <div className="register-progress"><i style={{width:((index+1)/scenarios.length*100)+"%"}}/></div>
    <div className="register-context"><span className="eyebrow">KONTEKS</span><h2>{current.title}</h2><p>{current.context}</p><small>{current.relationship}</small></div>
-   <div className="register-question"><b>{current.prompt}</b><div className="register-options">{current.options.map((option,i)=><button key={option.text} disabled={selected!==null} className={selected===i?(option.correct?"right":"wrong"):selected!==null&&option.correct?"right":""} onClick={()=>choose(i)}><span>{String.fromCharCode(65+i)}</span>{option.text}{selected!==null&&option.correct&&<CheckCircle2 size={17}/ >}{selected===i&&!option.correct&&<XCircle size={17}/>}</button>)}</div></div>
+   <div className="register-question"><b>{current.prompt}</b><div className="register-options">{current.options.map((option,i)=><button key={option.text} disabled={selected!==null} className={selected===i?(option.correct?"right":"wrong"):selected!==null&&option.correct?"right":""} onClick={()=>choose(i)}><span>{String.fromCharCode(65+i)}</span>{option.text}{selected!==null&&option.correct&&<CheckCircle2 size={17} />}{selected===i&&!option.correct&&<XCircle size={17}/>}</button>)}</div></div>
    {selected!==null&&<div className={"register-feedback "+(current.options[selected].correct?"right":"wrong")}><b>{current.options[selected].correct?"Leres! Pilihan tepat.":"Can kirang merenah."}</b><p>{current.options[selected].feedback}</p><small><strong>Catatan konteks:</strong> {current.note}</small></div>}
    <div className="register-actions">{selected!==null&&<button className="primary-btn" onClick={next}>{index===scenarios.length-1?"Lihat hasil":"Situasi berikutnya"} <ArrowRight size={16}/></button>}</div>
   </div>:<div className="register-result panel"><div className="register-result-icon"><TrophyIcon/></div><span className="eyebrow">HASIL LATIHAN KONTEKSTUAL</span><h2>{score>=5?"Hadé pisan!":"Terus latihan, kamampuhan bakal ningkat."}</h2><div className="register-score">{score}<small>/{scenarios.length}</small></div><p>{Math.round(score/scenarios.length*100)}% jawaban tepat. Fokus berikutnya: pahami siapa yang berbicara, kepada siapa, dan dalam situasi apa.</p><div className="register-review">{scenarios.map((item,i)=><div key={item.title}><span>{answers[i]?"✓":"×"}</span><b>{item.title}</b><small>{item.target}</small></div>)}</div><button className="primary-btn" onClick={reset}><RotateCcw size={16}/> Ulangi latihan</button></div>}
