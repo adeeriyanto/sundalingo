@@ -883,3 +883,120 @@ button:active:not(:disabled){transform:scale(.97)}
 .phase-seven .listening-note{background:#20372a;border-color:#45624d;color:#e0ebe2}
 .phase-seven .listening-note svg{color:#a7d9ad}
 .phase-seven .listening-note p{color:#d3e0d6}
+
+
+/* Layout refresh: Undak-Usuk and Menyimak */
+.phase-six,.phase-seven{width:100%;max-width:1180px;margin-inline:auto;gap:22px}
+.phase-six .section-heading,.phase-seven .section-heading{margin-bottom:0}
+.phase-six .register-hero,.phase-seven .listening-hero{
+ grid-template-columns:76px minmax(0,1fr);
+ gap:18px;
+ padding:20px 24px;
+ border-radius:18px;
+}
+.phase-six .register-hero-icon,.phase-seven .listening-hero-icon{
+ width:64px;height:64px;border-radius:18px;
+}
+.phase-six .register-quiz{
+ max-width:100%;
+ width:100%;
+ margin:0;
+ padding:22px;
+ display:grid;
+ grid-template-columns:minmax(260px,.88fr) minmax(0,1.12fr);
+ grid-template-areas:
+  "progress progress"
+  "context question"
+  "feedback feedback"
+  "actions actions";
+ gap:18px 22px;
+ align-items:start;
+}
+.phase-six .register-progress-head{grid-area:progress}
+.phase-six .register-progress{grid-area:progress;margin-top:22px;margin-bottom:0}
+.phase-six .register-context{grid-area:context;height:100%;min-height:210px;display:flex;flex-direction:column;justify-content:center;padding:22px}
+.phase-six .register-question{grid-area:question;margin:0!important;height:100%;padding:22px!important}
+.phase-six .register-question>b{font-size:15px!important;margin-bottom:18px!important}
+.phase-six .register-options{display:grid;gap:11px}
+.phase-six .register-options button{min-height:62px;padding:13px 15px;font-size:12px;line-height:1.55}
+.phase-six .register-options button>span{width:30px;height:30px;font-size:11px}
+.phase-six .register-feedback{grid-area:feedback;margin:0;padding:16px 18px}
+.phase-six .register-feedback>b{font-size:12px}
+.phase-six .register-feedback p,.phase-six .register-feedback small{font-size:11px}
+.phase-six .register-actions{grid-area:actions;margin:0}
+.phase-six .register-result{max-width:100%}
+
+.phase-seven .listening-card{
+ max-width:100%;
+ width:100%;
+ margin:0;
+ padding:22px;
+ display:grid;
+ grid-template-columns:minmax(260px,.88fr) minmax(0,1.12fr);
+ grid-template-areas:
+  "top top"
+  "progress progress"
+  "context question"
+  "player question"
+  "speed question"
+  "warning warning"
+  "feedback feedback"
+  "actions actions";
+ gap:15px 22px;
+ align-items:start;
+}
+.phase-seven .listening-top{grid-area:top}
+.phase-seven .listening-progress{grid-area:progress;margin:0 0 4px}
+.phase-seven .listening-context{grid-area:context;min-height:150px;display:flex;flex-direction:column;justify-content:center;padding:22px}
+.phase-seven .listening-player{grid-area:player;margin:0;display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px 13px;padding:16px}
+.phase-seven .listening-player .listen-button{grid-column:1/-1;justify-content:center;min-height:44px;font-size:11px}
+.phase-seven .listening-speed{grid-area:speed;margin:0;padding:12px 14px;border:1px solid #526d5b;border-radius:12px;background:#24392e}
+.phase-seven .listening-question{
+ grid-area:question;
+ margin:0!important;
+ padding:22px!important;
+ height:100%;
+}
+.phase-seven .listening-question>b{font-size:15px!important;margin-bottom:18px!important}
+.phase-seven .listening-options{grid-template-columns:1fr;gap:11px}
+.phase-seven .listening-options button{min-height:58px;padding:13px 15px;font-size:12px;line-height:1.5}
+.phase-seven .listening-options button>span{width:30px;height:30px;font-size:11px}
+.phase-seven .listening-warning{grid-area:warning;margin:0}
+.phase-seven .listening-feedback{grid-area:feedback;margin:0;padding:16px 18px}
+.phase-seven .listening-feedback>b{font-size:12px}
+.phase-seven .listening-feedback p,.phase-seven .listening-transcript p{font-size:11px}
+.phase-seven .listening-feedback summary{font-size:11px}
+.phase-seven .listening-actions{grid-area:actions;margin:0}
+.phase-seven .listening-result{max-width:100%}
+.phase-six .register-note,.phase-seven .listening-note{padding:15px 18px}
+.phase-six .register-note p,.phase-seven .listening-note p{font-size:10px}
+
+@media(max-width:820px){
+ .phase-six .register-quiz,.phase-seven .listening-card{
+  grid-template-columns:minmax(0,1fr);
+  grid-template-areas:
+   "progress"
+   "top"
+   "context"
+   "player"
+   "speed"
+   "question"
+   "warning"
+   "feedback"
+   "actions";
+  padding:17px;
+  gap:14px;
+ }
+ .phase-six .register-progress-head{grid-area:progress}
+ .phase-six .register-progress{grid-area:progress;margin-top:22px}
+ .phase-six .register-context,.phase-seven .listening-context{min-height:0;padding:18px}
+ .phase-six .register-question,.phase-seven .listening-question{padding:18px!important}
+ .phase-six .register-options button,.phase-seven .listening-options button{min-height:56px}
+}
+@media(max-width:560px){
+ .phase-six .register-hero,.phase-seven .listening-hero{grid-template-columns:1fr;padding:18px}
+ .phase-six .register-quiz,.phase-seven .listening-card{padding:13px;border-radius:15px}
+ .phase-six .register-context,.phase-seven .listening-context{padding:15px}
+ .phase-six .register-question,.phase-seven .listening-question{padding:15px!important}
+ .phase-six .register-options button,.phase-seven .listening-options button{font-size:11px}
+}
