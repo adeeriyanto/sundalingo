@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { Activity, ArrowRight, BookOpen, Brain, CalendarCheck, ChartNoAxesColumnIncreasing, Flame, Lightbulb, RotateCcw, Target, Trophy } from "lucide-react";
+import { Activity, ArrowRight, BookOpen, Brain, CalendarCheck, BarChart3, Flame, Lightbulb, RotateCcw, Target, Trophy } from "lucide-react";
 import { lessons, type Lesson, type Vocab } from "@/lib/curriculum";
 import type { Progress } from "@/lib/progress";
 
@@ -67,7 +67,7 @@ export default function PhaseFour({ progress, vocabulary, onStartLesson, onRevie
             {insights.weakLessons.length ? "Latih ulang materi prioritas" : "Lanjutkan lesson"} <ArrowRight size={17} />
           </button>
         </div>
-        <div className="adaptive-hero-art"><Brain size={56} /><span>AI-INSPIRED</span><small>Aturan adaptif lokal</small></div>
+        <div className="adaptive-hero-art"><Brain size={56} /><span>ADAPTIVE ENGINE</span><small>Aturan adaptif lokal</small></div>
       </div>
 
       <div className="adaptive-metrics">
