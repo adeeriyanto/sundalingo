@@ -642,3 +642,38 @@ button:active:not(:disabled){transform:scale(.97)}
  .sidebar{height:100vh;height:100dvh;overflow:hidden}
  .sidebar nav{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 }
+
+/* Fix: constrain the menu viewport so its own contents can scroll */
+.sidebar{
+ display:flex!important;
+ flex-direction:column!important;
+ height:100vh!important;
+ height:100dvh!important;
+ min-height:0!important;
+ overflow:hidden!important;
+}
+.sidebar>.brand{flex:0 0 auto!important}
+.sidebar>nav{
+ display:flex!important;
+ flex:1 1 0px!important;
+ height:0!important;
+ min-height:0!important;
+ max-height:100%!important;
+ flex-direction:column!important;
+ overflow-y:scroll!important;
+ overflow-x:hidden!important;
+ overscroll-behavior-y:contain;
+ -webkit-overflow-scrolling:touch;
+ touch-action:pan-y;
+ scrollbar-width:auto;
+ scrollbar-color:#668b70 transparent;
+}
+.sidebar>nav>.nav-item{flex:0 0 48px!important;min-height:48px!important}
+.sidebar>.sidebar-bottom,.sidebar>.version{flex:0 0 auto!important}
+.sidebar>.sidebar-bottom{margin-top:10px!important}
+.sidebar>nav::-webkit-scrollbar{width:5px}
+.sidebar>nav::-webkit-scrollbar-thumb{background:#668b70;border-radius:20px}
+@media(max-width:760px){
+ .sidebar{padding-bottom:14px!important}
+ .sidebar>nav{overflow-y:scroll!important;touch-action:pan-y}
+}
