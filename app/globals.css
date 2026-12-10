@@ -743,3 +743,48 @@ button:active:not(:disabled){transform:scale(.97)}
 .phase-six .register-result .primary-btn{background:#4b9a68;color:#fff}
 .phase-six .register-actions .primary-btn:hover,
 .phase-six .register-result .primary-btn:hover{background:#397d53}
+
+
+/* Make the question prompt unmistakable against the dark quiz panel */
+.phase-six .register-question{
+ background:#eaf3e8!important;
+ border:1px solid #bfd6c1!important;
+ border-radius:14px!important;
+ padding:17px 16px 16px!important;
+ margin-top:16px!important;
+}
+.phase-six .register-question>b{
+ display:block!important;
+ color:#173d2a!important;
+ background:transparent!important;
+ font-size:14px!important;
+ font-weight:700!important;
+ line-height:1.6!important;
+ margin:0 0 14px!important;
+ text-shadow:none!important;
+ opacity:1!important;
+}
+.phase-six .register-options button{
+ background:#ffffff!important;
+ color:#263c30!important;
+ border:1px solid #b9cbbb!important;
+ box-shadow:0 1px 2px rgba(15,40,25,.08)!important;
+}
+.phase-six .register-options button>span{
+ background:#e5f0e4!important;
+ color:#285b39!important;
+}
+.phase-six .register-options button:hover:not(:disabled){
+ background:#f3f9f1!important;
+ border-color:#5e9c6c!important;
+}
+.phase-six .register-options button.right{
+ background:#e3f3e4!important;
+ color:#174d2b!important;
+ border:2px solid #4f9a60!important;
+}
+.phase-six .register-options button.wrong{
+ background:#fff0ed!important;
+ color:#7c3029!important;
+ border:2px solid #c76c60!important;
+}
